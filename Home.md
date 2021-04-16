@@ -12,6 +12,7 @@
 
 # Box content:
 * Mini Whiteboard with pen
+test
 * 2 breadboards
 * Esp32 Microcontroller
 * 2 WS2812b LED strips with ten LEDs each
