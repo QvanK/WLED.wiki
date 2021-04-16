@@ -6,7 +6,7 @@ Here you see the IR receiver connected to the bread board.
 
 ![](https://user-images.githubusercontent.com/692308/115024929-06822000-9ec1-11eb-95e8-71681b5f7533.jpg)
 
-The pins or the IR receiver are (from left to right)
+The pins on the IR receiver are (from left to right)
 ```
   out (data) --> connected to 3.3V 
   gnd        --> connected to GND
