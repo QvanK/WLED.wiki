@@ -28,9 +28,10 @@ test
 3. Use (double sided) tape to stick the top borders together
 ![](https://user-images.githubusercontent.com/692308/115018318-fb76c200-9eb7-11eb-8b87-2269d6a5ef2a.jpg)
 4. Click the two breadboards together
-![](https://user-images.githubusercontent.com/692308/115018321-fc0f5880-9eb7-11eb-8708-a0e8e381c117.jpg)
+![](https://user-images.githubusercontent.com/692308/115019544-9fad3880-9eb9-11eb-943d-50cc8e91992c.jpg)
 5. Place the stuck together transparency and paper on the Whiteboard
 6. Use the breadboards to keep the paper & transparency in place
+> Make sure the breadboard is touching the red border and the protrusions are on the bottom
 ![](https://user-images.githubusercontent.com/692308/115018324-fca7ef00-9eb7-11eb-9517-a92a3147a64a.jpg)
 7. Cut the red, black and yellow wires to the lengths as shown in the diagram taking into account that each end of the wire should be 3 holes longer (this will take a while....)
 8. Plug the wires into the breadboard
