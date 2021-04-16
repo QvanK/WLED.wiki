@@ -1,6 +1,6 @@
-Prerequisites:
+# Prerequisites:
 
-Hardware:
+## Hardware:
 
 * USB-C cable
 * Pliers
@@ -8,12 +8,12 @@ Hardware:
 * Ruler
 * (double sided) Tape
 
-Software:
+## Software:
 
 * Visual studio Code
 
 
-Box content:
+# Box content:
 
 * Mini Whiteboard with pen
 * 2 breadboards
@@ -38,8 +38,10 @@ Initial Hardware assembly
 9. Stick the two LED strips on either side of the transparency, making sure they are lined out with the horizontal lines on the transparency
 
 Firmware compilation
-
 1. Download the latest version of the source code from:
-2. YVS Code will recommend installing the PlatformIO extension, please do so
-3. Compile as shown here https://github.com/Aircoookie/WLED/wiki/Compiling-WLED
+2. VS Code will recommend installing the PlatformIO extension, please do so
+3. Compile as shown here  
 
+
+Useful links:
+https://github.com/Aircoookie/WLED/wiki/Compiling-WLED
