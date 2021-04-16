@@ -52,7 +52,7 @@ Final assembly looks like this
 4. VS Code will recommend installing the PlatformIO extension, please do so
 5. Edit the "upload_port" and "monitor_port" values in the [env:esp32dev] to reflect the COM port used by the ESP32 (e.g. COM5, COM4, etc...)
 6. Make sure to read the instructions in: usermods/TTGO-T-Display/README.md
-7. IMPORTANT! execute the steps described below BEFOR compiling:
+7. IMPORTANT! execute the steps described below BEFORE compiling:
 
 TFT_eSPI Library Adjustments (board selection)
 We need to modify a file in the `TFT_eSPI` library to select the correct board.  If you followed the directions to modify and save the `platformio.ini` file above, the `User_Setup_Select.h` file can be found in the `/.pio/libdeps/esp32dev/TFT_eSPI_ID1559` folder.
