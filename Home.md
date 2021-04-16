@@ -56,7 +56,9 @@ Modify the  `User_Setup_Select.h` file as follows:
 9. Set up the WLED Firmware
 
 # Final Hardware Assembly
-1. Disconnect the 
+1. Disconnect the ESP32 from the PC
+2. Place the ESP32 on the breadboard, making sure the pins are lined up correctly with the wires
+3.
 
 # Useful links:
 * Original wiki: https://github.com/Aircoookie/WLED/wiki
