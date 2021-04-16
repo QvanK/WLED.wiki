@@ -1,5 +1,3 @@
-# Connecting the IR Remove
-
 ![](https://user-images.githubusercontent.com/692308/115026056-52819480-9ec2-11eb-9605-79eb39246e28.jpg)
 
 Here you see the IR receiver connected to the bread board.
