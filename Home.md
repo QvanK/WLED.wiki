@@ -31,7 +31,9 @@ test
 ![](https://user-images.githubusercontent.com/692308/115019544-9fad3880-9eb9-11eb-943d-50cc8e91992c.jpg)
 5. Place the stuck together transparency and paper on the Whiteboard
 6. Use the breadboards to keep the paper & transparency in place
+
 > Make sure the breadboard is touching the red border and the protrusions are on the bottom
+
 ![](https://user-images.githubusercontent.com/692308/115018324-fca7ef00-9eb7-11eb-9517-a92a3147a64a.jpg)
 7. Cut the red, black and yellow wires to the lengths as shown in the diagram taking into account that each end of the wire should be 3 holes longer (this will take a while....)
 8. Plug the wires into the breadboard
@@ -44,7 +46,7 @@ Final assembly looks like this
 ![](https://user-images.githubusercontent.com/692308/115018333-fd408580-9eb7-11eb-8eb8-ba35ec618566.jpg)
 
 # Firmware compilation
-1. Glone the git repo from: https://github.com/QvanK/WLED/
+1. Clone the git repo from: https://github.com/QvanK/WLED/
 2. Make sure the ESP32 is NOT plugged into the breadboard
 3. Connect the ESP32 Microcontroller to your PC with the USB-C cable (check the PCs device manager and note down the COM port used by the ESP32)
 4. VS Code will recommend installing the PlatformIO extension, please do so
