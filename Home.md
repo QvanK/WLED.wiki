@@ -20,7 +20,7 @@
 * IR remote controller with spare battery
 * bag with additional components for future projects
 
-#Initial Hardware assembly
+# Initial Hardware assembly
 1. Place transparency on the paper with the ESP32 pinout diagram
 2. Carefully remove the pen holder from the Whiteboard
 3. Use (double sided) tape to stick the top borders together
@@ -31,11 +31,16 @@
 8. Plug the wires into the breadboard
 9. Stick the two LED strips on either side of the transparency, making sure they are lined out with the horizontal lines on the transparency
 
-#Firmware compilation
-1. Download the latest version of the source code from:
-2. VS Code will recommend installing the PlatformIO extension, please do so
-3. Make sure to read the instructions in: usermods/TTGO-T-Display/README.md
-4. ### TFT_eSPI Library Adjustments (board selection)
+# Firmware compilation
+1. Download the latest version of the source code from: https://github.com/QvanK/WLED/
+2. Make sure the ESP32 is NOT plugged into the breadboard
+3. Connect the ESP32 Microcontroller to your PC with the USB-C cable (check the PCs device manager and note down the COM port used by the ESP32)
+4. VS Code will recommend installing the PlatformIO extension, please do so
+5. Edit the "upload_port" and "monitor_port" values in the [env:esp32dev] to reflect the COM port used by the ESP32 (e.g. COM5, COM4, etc...)
+6. Make sure to read the instructions in: usermods/TTGO-T-Display/README.md
+7. IMPORTANT! execute the steps described below BEFOR compiling:
+
+TFT_eSPI Library Adjustments (board selection)
 We need to modify a file in the `TFT_eSPI` library to select the correct board.  If you followed the directions to modify and save the `platformio.ini` file above, the `User_Setup_Select.h` file can be found in the `/.pio/libdeps/esp32dev/TFT_eSPI_ID1559` folder.
 
 Modify the  `User_Setup_Select.h` file as follows:
@@ -48,5 +53,6 @@ Modify the  `User_Setup_Select.h` file as follows:
 #include <User_Setups/Setup25_TTGO_T_Display.h>    // Setup file for ESP32 and TTGO T-Display ST7789V SPI bus TFT
 ```
 
-#Useful links:
-https://github.com/Aircoookie/WLED/wiki/Compiling-WLED
+# Useful links:
+* Original wiki: https://github.com/Aircoookie/WLED/wiki
+* Original compilation guide: https://github.com/Aircoookie/WLED/wiki/Compiling-WLED
