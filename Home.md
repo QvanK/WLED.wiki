@@ -58,5 +58,3 @@ Modify the  `User_Setup_Select.h` file as follows:
 # Useful links:
 * Original wiki: https://github.com/Aircoookie/WLED/wiki
 * Original compilation guide: https://github.com/Aircoookie/WLED/wiki/Compiling-WLED
-
-&#169; &#8474;uinten
