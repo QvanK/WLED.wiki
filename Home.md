@@ -52,9 +52,11 @@ Modify the  `User_Setup_Select.h` file as follows:
 ```ini
 #include <User_Setups/Setup25_TTGO_T_Display.h>    // Setup file for ESP32 and TTGO T-Display ST7789V SPI bus TFT
 ```
-8. Compile the Firmware bij clicking on the checkmark &#8474; on the bottom bar, if that goes well, compile again and upload the firmware by clicking on the "arrow pointing right" on the bottom bar
+8. Compile the Firmware bij clicking on the &#10003; on the bottom bar, if that goes well, compile again and upload the firmware by clicking on the &#8594; on the bottom bar
 
 
 # Useful links:
 * Original wiki: https://github.com/Aircoookie/WLED/wiki
 * Original compilation guide: https://github.com/Aircoookie/WLED/wiki/Compiling-WLED
+
+&#169; &#8474;uinten
