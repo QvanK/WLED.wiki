@@ -1,7 +1,6 @@
 # Prerequisites:
 
 ## Hardware:
-
 * USB-C cable
 * Pliers
 * Small utility knife
@@ -9,12 +8,9 @@
 * (double sided) Tape
 
 ## Software:
-
 * Visual studio Code
 
-
 # Box content:
-
 * Mini Whiteboard with pen
 * 2 breadboards
 * Esp32 Microcontroller
@@ -24,9 +20,7 @@
 * IR remote controller with spare battery
 * bag with additional components for future projects
 
-
-Initial Hardware assembly
-
+#Initial Hardware assembly
 1. Place transparency on the paper with the ESP32 pinout diagram
 2. Carefully remove the pen holder from the Whiteboard
 3. Use (double sided) tape to stick the top borders together
@@ -37,11 +31,22 @@ Initial Hardware assembly
 8. Plug the wires into the breadboard
 9. Stick the two LED strips on either side of the transparency, making sure they are lined out with the horizontal lines on the transparency
 
-Firmware compilation
+#Firmware compilation
 1. Download the latest version of the source code from:
 2. VS Code will recommend installing the PlatformIO extension, please do so
-3. Compile as shown here  
+3. Make sure to read the instructions in: usermods/TTGO-T-Display/README.md
+4. ### TFT_eSPI Library Adjustments (board selection)
+We need to modify a file in the `TFT_eSPI` library to select the correct board.  If you followed the directions to modify and save the `platformio.ini` file above, the `User_Setup_Select.h` file can be found in the `/.pio/libdeps/esp32dev/TFT_eSPI_ID1559` folder.
 
+Modify the  `User_Setup_Select.h` file as follows:
+* Comment out the following line (which is the 'default' setup file):
+```ini
+//#include <User_Setup.h>           // Default setup is root library folder
+```
+* Uncomment the following line (which points to the setup file for the TTGO T-Display):
+```ini
+#include <User_Setups/Setup25_TTGO_T_Display.h>    // Setup file for ESP32 and TTGO T-Display ST7789V SPI bus TFT
+```
 
-Useful links:
+#Useful links:
 https://github.com/Aircoookie/WLED/wiki/Compiling-WLED
