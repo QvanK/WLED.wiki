@@ -72,7 +72,7 @@ Modify the  `User_Setup_Select.h` file as follows:
 # Final Hardware Assembly
 1. Disconnect the ESP32 from the PC
 2. Place the ESP32 on the breadboard, making sure the pins are lined up correctly with the wires
-3.
+3. If you did not already, connect the LEDs to the breadboard as shown in the final assembly picture
 
 # Useful links:
 * Original wiki: https://github.com/Aircoookie/WLED/wiki
