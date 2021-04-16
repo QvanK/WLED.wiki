@@ -23,17 +23,27 @@ test
 
 # Initial Hardware assembly
 1. Place transparency on the paper with the ESP32 pinout diagram
+![](https://user-images.githubusercontent.com/692308/115018317-fb76c200-9eb7-11eb-815e-0066c57e30ff.jpg)
 2. Carefully remove the pen holder from the Whiteboard
 3. Use (double sided) tape to stick the top borders together
+![](https://user-images.githubusercontent.com/692308/115018318-fb76c200-9eb7-11eb-8b87-2269d6a5ef2a.jpg)
 4. Click the two breadboards together
+![](https://user-images.githubusercontent.com/692308/115018321-fc0f5880-9eb7-11eb-8708-a0e8e381c117.jpg)
 5. Place the stuck together transparency and paper on the Whiteboard
 6. Use the breadboards to keep the paper & transparency in place
+![](https://user-images.githubusercontent.com/692308/115018324-fca7ef00-9eb7-11eb-9517-a92a3147a64a.jpg)
 7. Cut the red, black and yellow wires to the lengths as shown in the diagram taking into account that each end of the wire should be 3 holes longer (this will take a while....)
 8. Plug the wires into the breadboard
+![](https://user-images.githubusercontent.com/692308/115019050-ebabad80-9eb8-11eb-9cd2-a3cd516077c8.jpg)
 9. Stick the two LED strips on either side of the transparency, making sure they are lined out with the horizontal lines on the transparency
+![](https://user-images.githubusercontent.com/692308/115018328-fd408580-9eb7-11eb-9340-6730ede69bfb.jpg)
+![](https://user-images.githubusercontent.com/692308/115018331-fd408580-9eb7-11eb-8b91-03384d7b5383.jpg)
+
+Final assembly looks like this
+![](https://user-images.githubusercontent.com/692308/115018333-fd408580-9eb7-11eb-8eb8-ba35ec618566.jpg)
 
 # Firmware compilation
-1. Download the latest version of the source code from: https://github.com/QvanK/WLED/
+1. Glone the git repo from: https://github.com/QvanK/WLED/
 2. Make sure the ESP32 is NOT plugged into the breadboard
 3. Connect the ESP32 Microcontroller to your PC with the USB-C cable (check the PCs device manager and note down the COM port used by the ESP32)
 4. VS Code will recommend installing the PlatformIO extension, please do so
