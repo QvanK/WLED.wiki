@@ -39,4 +39,7 @@ Initial Hardware assembly
 
 Firmware compilation
 
-1. 
+1. Download the latest version of the source code from:
+2. YVS Code will recommend installing the PlatformIO extension, please do so
+3. Compile as shown here https://github.com/Aircoookie/WLED/wiki/Compiling-WLED
+
