@@ -24,7 +24,7 @@ test
 # Initial Hardware assembly
 1. Place transparency on the paper with the ESP32 pinout diagram
 ![](https://user-images.githubusercontent.com/692308/115018317-fb76c200-9eb7-11eb-815e-0066c57e30ff.jpg)
-2. Carefully remove the pen holder from the Whiteboard
+2. Carefully remove the pen holder from the Whiteboard (this will make life simpler later on)
 3. Use (double sided) tape to stick the top borders together
 ![](https://user-images.githubusercontent.com/692308/115018318-fb76c200-9eb7-11eb-8b87-2269d6a5ef2a.jpg)
 4. Click the two breadboards together
