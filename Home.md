@@ -35,11 +35,12 @@ test
 > Make sure the breadboard is touching the red border and the protrusions are on the bottom
 
 ![](https://user-images.githubusercontent.com/692308/115018324-fca7ef00-9eb7-11eb-9517-a92a3147a64a.jpg)
+
 7. Cut the red, black and yellow wires to the lengths as shown in the diagram taking into account that each end of the wire should be 3 holes longer (this will take a while....) OR use the altrnative layout with no crossed wires
 
-![](https://user-images.githubusercontent.com/39484227/116296591-b0538d80-a79a-11eb-9e87-cbf0dfef2c73.png)
 8. Plug the wires into the breadboard
 ![](https://user-images.githubusercontent.com/692308/115019050-ebabad80-9eb8-11eb-9cd2-a3cd516077c8.jpg)
+![](https://user-images.githubusercontent.com/39484227/116296591-b0538d80-a79a-11eb-9e87-cbf0dfef2c73.png)
 9. Stick the two LED strips on either side of the transparency, making sure they are lined out with the horizontal lines on the transparency
 ![](https://user-images.githubusercontent.com/692308/115018328-fd408580-9eb7-11eb-9340-6730ede69bfb.jpg)
 ![](https://user-images.githubusercontent.com/692308/115018331-fd408580-9eb7-11eb-8b91-03384d7b5383.jpg)
