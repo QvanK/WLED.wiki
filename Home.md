@@ -57,7 +57,7 @@ Final assembly looks like this
 2. Make sure the ESP32 is NOT plugged into the breadboard
 3. Connect the ESP32 Microcontroller to your PC with the USB-C cable (check the PCs device manager and note down the COM port used by the ESP32)
 4. VS Code will recommend installing the PlatformIO extension, please do so
-5. Edit the "upload_port" and "monitor_port" values in the [env:esp32dev] to reflect the COM port used by the ESP32 (e.g. COM5, COM4, etc...)
+5. in the platformio.ini file edit the "upload_port" and "monitor_port" values in the [env:esp32dev] to reflect the COM port used by the ESP32 (e.g. COM5, COM4, etc...)
 6. Make sure to read the instructions in: usermods/TTGO-T-Display/README.md
 7. IMPORTANT! execute the steps described below BEFORE compiling:
 
