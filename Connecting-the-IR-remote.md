@@ -8,7 +8,7 @@ The pins on the IR receiver are (from left to right)
 ```
   out (data) --> connected to pin GPIO15
   gnd        --> connected to GND
-  vcc        --> connected to VCC
+  vcc        --> connected to 3.3v VCC
 ```
 
 ## Configuration
