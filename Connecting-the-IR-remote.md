@@ -6,9 +6,9 @@ Here you see the IR receiver connected to the bread board.
 
 The pins on the IR receiver are (from left to right)
 ```
-  out (data) --> connected to 3.3V 
+  out (data) --> connected to pin GPIO15
   gnd        --> connected to GND
-  vcc        --> connected to pin GPIO15
+  vcc        --> connected to VCC
 ```
 
 ## Configuration
